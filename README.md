@@ -5,6 +5,8 @@
 
 An AI-powered seismic risk assessment tool for buildings in Dhaka, Bangladesh. Built with agentic function calling — the LLM is constrained to use deterministic, research-backed Python tools rather than generating engineering calculations.
 
+*YouTube: [https://youtu.be/awxUflsitOY](https://youtu.be/awxUflsitOY)*
+
 ---
 
 ## Architecture
